@@ -1,5 +1,7 @@
 public class Practice {
     public static void main(String[] args) {
-        System.out.println("~linked lists practice~");
+        Node myNode = new Node();
+        myNode.value = 'x';
+        System.out.println(myNode);
     }
 }
