@@ -1,17 +1,24 @@
 public class Practice {
     public static void main(String[] args) {
-        Node myNode = new Node();
+        Node myNode = new Node('w', null);
         myNode.value = 'w';
+        Node otherNode = new Node('x', null);
+        Node coolNode = new Node('e', null);
+        myNode.next = otherNode;
+        otherNode.next = coolNode;
 
-        Node otherNode = new Node();
-        otherNode.value = 'e';
+        Node current = myNode;
 
-        Node coolNode = otherNode;
+        while(current != null) {
+            System.out.println(current.value);
+            current = current.next;
+        }
 
-        coolNode.value = 't';
-
-        System.out.println(myNode.value);
-        System.out.println(otherNode.value);
-        System.out.println(coolNode.value);
+        // myNode.next = otherNode;
+        // otherNode.next = coolNode;
+       
+        // System.out.println(myNode.value);
+        // System.out.println(myNode.next.value);
+        // System.out.println(myNode.next.next.value);
     }
 }
