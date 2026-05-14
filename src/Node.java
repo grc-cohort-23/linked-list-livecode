@@ -5,9 +5,23 @@ public class Node {
     public Node(char c, Node next){
         this.value = c;
         this.next = next;
-    }
-}
+        
 
+    }
+
+    public int length(){
+            int count = 0;
+            
+            Node current = this;
+
+            while(current != null){
+                count++;
+                current = current.next;
+            }
+            return count;
+    }
+
+}
 
 
     // public int data;       // data stored in this node
