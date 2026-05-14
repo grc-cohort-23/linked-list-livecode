@@ -6,4 +6,17 @@ public class Node {
         this.value = value;
         this.next = next;
     }
+
+    public int length(){
+        int count = 0;
+
+        Node cur = this;
+
+        while(cur != null) {
+            count++;
+            cur = cur.next;
+        }
+
+        return count;
+    }
 }
